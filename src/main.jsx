@@ -2,9 +2,13 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
+import GetRequestComponent from './componentes/GetRequestComponent'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+    <GetRequestComponent url="https://outlook.com" interval={60000} />
+    <GetRequestComponent url="https://google.com" interval={60000} />
+    <GetRequestComponent url="https://mewe.com/" interval={60000} />
+    <GetRequestComponent url="https://indeed.com" interval={60000} />
   </StrictMode>,
 )
