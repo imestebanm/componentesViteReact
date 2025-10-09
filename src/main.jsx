@@ -6,9 +6,9 @@ import GetRequestComponent from './componentes/GetRequestComponent'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <GetRequestComponent url="https://outlook.com" interval={60000} />
-    <GetRequestComponent url="https://google.com" interval={60000} />
-    <GetRequestComponent url="https://mewe.com/" interval={60000} />
-    <GetRequestComponent url="https://indeed.com" interval={60000} />
+    <GetRequestComponent url="https://sensores.cmasccp.cl" interval={10000} />
+    <GetRequestComponent url="https://servidor.cmasccp.cl" interval={10000} />
+    <GetRequestComponent url="https://google.com/" interval={60000} />
+    <GetRequestComponent url="https://www.transunion.com" interval={60000} />
   </StrictMode>,
 )

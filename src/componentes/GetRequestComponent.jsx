@@ -9,12 +9,15 @@ const GetRequestComponent = ({ url, interval = 5000 }) => {
     useEffect(() => {
         let isMounted = true;
         const checkStatus = () => {
-            fetch(url, { method: 'GET', mode: 'no-cors' })
-                .then(() => {
+            fetch(url, { method: 'GET', mode: 'cors' })
+                .then((response) => {
                     if (isMounted) {
+                        console.log(response);
+
                         setIsOnline(true);
                         setError(null);
                         setLastChecked(new Date().toLocaleTimeString());
+
                     }
                 })
                 .catch((err) => {
